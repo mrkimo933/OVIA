@@ -1,0 +1,193 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* Aura Botanicals — Kanva-Inspired Earthy Palette */
+:root {
+  /* Brand Colors: Greyish Cream, Dark Olive, Charcoal, Pebble Grey */
+  --background: #F2F2EF;
+  /* Light Greyish Cream */
+  --foreground: #1A1C18;
+  /* Near-Black Charcoal */
+  --card: #EBEBE6;
+  /* Soft Pebble Grey */
+  --card-foreground: #1A1C18;
+  --popover: #F2F2EF;
+  --popover-foreground: #1A1C18;
+  --primary: #3C4433;
+  /* Dark Olive Green */
+  --primary-foreground: #F2F2EF;
+  --secondary: #E4E4DF;
+  /* Warm Light Grey */
+  --secondary-foreground: #1A1C18;
+  --muted: #EBEBE6;
+  /* Pebble Grey */
+  --muted-foreground: #6B6E65;
+  /* Muted Olive */
+  --accent: #4F5843;
+  /* Medium Olive */
+  --accent-foreground: #F2F2EF;
+  --destructive: #9E4A42;
+  --destructive-foreground: #F2F2EF;
+  --border: #DDDDD8;
+  --input: #EBEBE6;
+  --ring: #3C4433;
+  --chart-1: #3C4433;
+  --chart-2: #6B6E65;
+  --chart-3: #4F5843;
+  --chart-4: #8A8D82;
+  --chart-5: #2A2E24;
+  --radius: 0.75rem;
+  --sidebar: #EBEBE6;
+  --sidebar-foreground: #1A1C18;
+  --sidebar-primary: #3C4433;
+  --sidebar-primary-foreground: #F2F2EF;
+  --sidebar-accent: #E4E4DF;
+  --sidebar-accent-foreground: #1A1C18;
+  --sidebar-border: #DDDDD8;
+  --sidebar-ring: #3C4433;
+}
+
+.dark {
+  --background: #1A1C18;
+  /* Dark Charcoal */
+  --foreground: #F2F2EF;
+  /* Light Cream */
+  --card: #2A2E24;
+  /* Dark Olive */
+  --card-foreground: #F2F2EF;
+  --popover: #1A1C18;
+  --popover-foreground: #F2F2EF;
+  --primary: #6B7A5A;
+  /* Lighter Olive */
+  --primary-foreground: #F2F2EF;
+  --secondary: #2A2E24;
+  --secondary-foreground: #F2F2EF;
+  --muted: #2A2E24;
+  --muted-foreground: #A0A399;
+  /* Soft Grey-Green */
+  --accent: #3C4433;
+  --accent-foreground: #F2F2EF;
+  --destructive: #9E4A42;
+  --destructive-foreground: #F2F2EF;
+  --border: #353930;
+  --input: #2A2E24;
+  --ring: #6B7A5A;
+  --chart-1: #6B7A5A;
+  --chart-2: #A0A399;
+  --chart-3: #8A8D82;
+  --chart-4: #4F5843;
+  --chart-5: #3C4433;
+  --sidebar: #2A2E24;
+  --sidebar-foreground: #F2F2EF;
+  --sidebar-primary: #6B7A5A;
+  --sidebar-primary-foreground: #F2F2EF;
+  --sidebar-accent: #353930;
+  --sidebar-accent-foreground: #F2F2EF;
+  --sidebar-border: #353930;
+  --sidebar-ring: #6B7A5A;
+}
+
+@theme inline {
+  --font-sans: 'DM Sans', 'DM Sans Fallback', sans-serif;
+  --font-serif: 'Playfair Display', 'Playfair Display Fallback', serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback', monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 8px);
+  --radius-2xl: calc(var(--radius) + 16px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom soft shadow utility */
+.boty-shadow {
+  box-shadow: rgba(14, 63, 126, 0.04) 0px 0px 0px 1px, rgba(42, 51, 69, 0.04) 0px 1px 1px -0.5px, rgba(42, 51, 70, 0.04) 0px 3px 3px -1.5px, rgba(42, 51, 70, 0.04) 0px 6px 6px -3px, rgba(14, 63, 126, 0.04) 0px 12px 12px -6px, rgba(14, 63, 126, 0.04) 0px 24px 24px -12px;
+}
+
+/* Smooth transitions */
+.boty-transition {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Blur in animation */
+@keyframes blur-in {
+  0% {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translateY(10px);
+  }
+
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.animate-blur-in {
+  animation: blur-in 0.8s ease-out;
+}
+
+/* Scale fade in animation */
+@keyframes scale-fade-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-fade-in {
+  animation: scale-fade-in 0.6s ease-out;
+}

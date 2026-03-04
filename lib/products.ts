@@ -1,0 +1,330 @@
+export type Category = "serum" | "moisturizer" | "cleanser" | "oil"
+
+export interface Product {
+    id: string
+    name: string
+    tagline: string
+    description: string
+    price: number
+    originalPrice: number | null
+    image: string
+    badge: "Bestseller" | "Sale" | "New" | "Award Winner" | null
+    category: Category
+    sizes: string[]
+    details: string
+    howToUse: string
+    ingredients: string
+    delivery: string
+}
+
+export const products: Product[] = [
+    // Serums
+    {
+        id: "radiant-gold-serum",
+        name: "Radiant Gold Serum",
+        tagline: "Illuminate your natural glow",
+        description: "Illuminating & hydrating face elixir",
+        price: 85,
+        originalPrice: 110,
+        image: "/images/products/aura_serum.png",
+        badge: "Bestseller",
+        category: "serum",
+        sizes: ["30ml", "50ml"],
+        details: "Our Radiant Gold Serum combines stabilized Vitamin C with rosehip seed oil and sea buckthorn extract. The formula is designed to penetrate deep into the skin, targeting dark spots and uneven tone while protecting against environmental stressors.",
+        howToUse: "Apply 3-4 drops to cleansed face and neck morning and evening. Gently pat into skin until absorbed.",
+        ingredients: "Aqua, Ascorbic Acid (Vitamin C), Rosa Canina Seed Oil, Hippophae Rhamnoides Oil.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "vitamin-c-glow-drops",
+        name: "Vitamin C Glow Drops",
+        tagline: "Your daily dose of sunshine",
+        description: "Potent antioxidant brightening drops",
+        price: 75,
+        originalPrice: null,
+        image: "/images/products/aura_glow_drops.png",
+        badge: "New",
+        category: "serum",
+        sizes: ["30ml"],
+        details: "A concentrated 20% Vitamin C formula that instantly brightens the complexion by neutralizing free radicals.",
+        howToUse: "Apply 2-3 drops in the morning before moisturizer. Always follow with SPF.",
+        ingredients: "Aqua, L-Ascorbic Acid, Ferulic Acid, Hyaluronic Acid.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "hyaluronic-plumping-serum",
+        name: "Hyaluronic Plumping Serum",
+        tagline: "Deep hydration multiplier",
+        description: "Multi-weight hyaluronic acid hydration",
+        price: 65,
+        originalPrice: null,
+        image: "/images/products/aura_plumping_serum.png",
+        badge: null,
+        category: "serum",
+        sizes: ["50ml"],
+        details: "Features three molecular weights of hyaluronic acid to hydrate different layers of the skin simultaneously for a plumped look.",
+        howToUse: "Apply to damp skin morning and night, immediately after cleansing or toning.",
+        ingredients: "Aqua, Sodium Hyaluronate, Panthenol, Glycerin.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+
+    {
+        id: "peptide-firming-elixir",
+        name: "Peptide Firming Elixir",
+        tagline: "Uplift and firm",
+        description: "Advanced collagen-boosting peptides",
+        price: 92,
+        originalPrice: null,
+        image: "/images/products/aura_peptide_elixir.png",
+        badge: "Award Winner",
+        category: "serum",
+        sizes: ["30ml"],
+        details: "A peptide-rich formula designed to support skin elasticity and visibly reduce the appearance of fine lines and wrinkles.",
+        howToUse: "Massage into face and neck using upward strokes.",
+        ingredients: "Aqua, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    // Moisturizers
+    {
+        id: "restorative-night-cream",
+        name: "Restorative Night Cream",
+        tagline: "Deep moisture, overnight repair",
+        description: "Rich regeneration treatment",
+        price: 95,
+        originalPrice: null,
+        image: "/images/products/aura_cream.png",
+        badge: "Award Winner",
+        category: "moisturizer",
+        sizes: ["50ml", "100ml"],
+        details: "A rich yet lightweight moisturizer that delivers intense hydration without heaviness.",
+        howToUse: "Apply a small amount to face and neck every evening.",
+        ingredients: "Aqua, Butyrospermum Parkii Butter, Sodium Hyaluronate, Squalane.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "rose-cellular-eye-cream",
+        name: "Rose Cellular Eye Cream",
+        tagline: "Brighten the delicate contour",
+        description: "Targeted brightening contour treatment",
+        price: 82,
+        originalPrice: 95,
+        image: "/images/products/aura_eye_cream.png",
+        badge: "Sale",
+        category: "moisturizer",
+        sizes: ["15ml"],
+        details: "A targeted eye treatment combining rose extracts and peptides to visibly reduce dark circles.",
+        howToUse: "Gently dab a pea-sized amount along the orbital bone.",
+        ingredients: "Aqua, Rosa Damascena Flower Extract, Caffeine.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "daily-defense-spf",
+        name: "Daily Defense SPF 30",
+        tagline: "Protect and hydrate",
+        description: "Mineral sunscreen and moisturizer",
+        price: 58,
+        originalPrice: null,
+        image: "/images/products/aura_spf_cream.png",
+        badge: "New",
+        category: "moisturizer",
+        sizes: ["50ml"],
+        details: "Broad-spectrum mineral SPF perfectly blended with daily hydration.",
+        howToUse: "Apply generously as the last step of your morning routine.",
+        ingredients: "Zinc Oxide 20%, Aqua, Aloe Barbadensis Leaf Juice.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "cloud-whipped-cream",
+        name: "Cloud Whipped Cream",
+        tagline: "Weightless morning hydration",
+        description: "Breathable daily moisturizer",
+        price: 64,
+        originalPrice: null,
+        image: "/images/products/aura_whipped_cream.png",
+        badge: null,
+        category: "moisturizer",
+        sizes: ["50ml"],
+        details: "An airy, whipped texture that absorbs instantly to lock in moisture.",
+        howToUse: "Apply a dime-sized amount every morning.",
+        ingredients: "Aqua, Glycerin, Caprylic/Capric Triglyceride.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "ceramide-barrier-balm",
+        name: "Ceramide Barrier Balm",
+        tagline: "Ultimate skin protection",
+        description: "Intensive rescue balm for dry skin",
+        price: 78,
+        originalPrice: null,
+        image: "/images/products/aura_barrier_balm.png",
+        badge: "Bestseller",
+        category: "moisturizer",
+        sizes: ["50ml"],
+        details: "A thick, comforting balm that repairs the skin barrier with a concentrated blend of ceramides.",
+        howToUse: "Warm between fingers and press into irritated or dry areas.",
+        ingredients: "Aqua, Ceramide NP, Ceramide AP, Ceramide EOP.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    // Cleansers
+    {
+        id: "mineral-cleansing-lotion",
+        name: "Mineral Cleansing Lotion",
+        tagline: "Cleanse without compromise",
+        description: "Gentle soothing & hydrating wash",
+        price: 55,
+        originalPrice: null,
+        image: "/images/products/aura_cleanser.png",
+        badge: null,
+        category: "cleanser",
+        sizes: ["200ml"],
+        details: "Our Mineral Cleansing Lotion uses coconut-derived surfactants that cleanse effectively without stripping.",
+        howToUse: "Massage onto face in circular motions. Rinse thoroughly.",
+        ingredients: "Aqua, Coco-Glucoside, Avena Sativa Kernel Extract.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "radiance-toner",
+        name: "Radiance Toner",
+        tagline: "pH restoring mist",
+        description: "Rosehip & Hibiscus balancing essence",
+        price: 45,
+        originalPrice: null,
+        image: "/images/products/aura_toner.png",
+        badge: "New",
+        category: "cleanser",
+        sizes: ["100ml", "200ml"],
+        details: "A soothing botanical toner that instantly refreshes and balances the skin's pH.",
+        howToUse: "Spray generously over face and neck after cleansing.",
+        ingredients: "Rosa Damascena Flower Water, Hibiscus Sabdariffa Extract.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "elevate-facial-mist",
+        name: "Elevate Facial Mist",
+        tagline: "A burst of morning hydration",
+        description: "Hydrating & refreshing morning spray",
+        price: 38,
+        originalPrice: null,
+        image: "/images/products/aura_mist.png",
+        badge: null,
+        category: "cleanser",
+        sizes: ["100ml"],
+        details: "An ultra-fine hydrating mist offering a quick burst of moisture.",
+        howToUse: "Mist over your face from a distance of 20cm.",
+        ingredients: "Aqua, Citrus Aurantium Amara Flower Water, Sodium Hyaluronate.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "terra-clay-mask",
+        name: "Terra Deep Pore Mask",
+        tagline: "Draw out impurities naturally",
+        description: "Purifying & exfoliating treatment",
+        price: 64,
+        originalPrice: null,
+        image: "/images/products/aura_mask.png",
+        badge: "Bestseller",
+        category: "cleanser",
+        sizes: ["120ml"],
+        details: "A purifying clay mask that draws out impurities from the pores.",
+        howToUse: "Apply an even layer to clean skin. Leave for 10-15 mins.",
+        ingredients: "Aqua, Kaolin, Bentonite, Charcoal Powder.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "gel-to-milk-cleanser",
+        name: "Gel-to-Milk Melt",
+        tagline: "Transformative daily cleanse",
+        description: "Makeup removing gel cleanser",
+        price: 48,
+        originalPrice: null,
+        image: "/images/products/aura_gel_cleanser.png",
+        badge: null,
+        category: "cleanser",
+        sizes: ["150ml"],
+        details: "An oil-based gel that melts away makeup and transforms into a milky emulsion upon contact with water.",
+        howToUse: "Massage onto dry skin, then add water to emulsify and rinse.",
+        ingredients: "Helianthus Annuus Seed Oil, Glycerin, Aqua.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "aha-bha-exfoliator",
+        name: "AHA/BHA Liquid Exfoliator",
+        tagline: "Reveal smoother skin",
+        description: "Gentle chemical exfoliation",
+        price: 52,
+        originalPrice: 65,
+        image: "/images/products/aura_aha_exfoliator.png",
+        badge: "Sale",
+        category: "cleanser",
+        sizes: ["100ml"],
+        details: "A leave-on liquid exfoliant that unclogs pores and smooths skin texture.",
+        howToUse: "Apply with a cotton pad 2-3 times per week after cleansing.",
+        ingredients: "Aqua, Lactic Acid, Salicylic Acid, Aloe Barbadensis Leaf Juice.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    // Oils
+    {
+        id: "amber-glow-body-oil",
+        name: "Amber Glow Body Oil",
+        tagline: "Golden hour in a bottle",
+        description: "Bergamot, Sandalwood & Argan body oil",
+        price: 72,
+        originalPrice: null,
+        image: "/images/products/aura_body_oil.png",
+        badge: "Bestseller",
+        category: "oil",
+        sizes: ["100ml"],
+        details: "A luxurious blend of precious botanical oils that deeply nourish and restore body skin.",
+        howToUse: "Apply generously to damp skin after showering.",
+        ingredients: "Argania Spinosa Kernel Oil, Vitis Vinifera Seed Oil, Santalum Album Oil.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "midnight-recovery-oil",
+        name: "Midnight Recovery Oil",
+        tagline: "Repair while you sleep",
+        description: "Overnight facial oil blend",
+        price: 86,
+        originalPrice: null,
+        image: "/images/products/aura_midnight_oil.png",
+        badge: "New",
+        category: "oil",
+        sizes: ["30ml"],
+        details: "A potent blend of evening primrose and lavender oils to repair the skin barrier overnight.",
+        howToUse: "Press 3-4 drops into skin every night.",
+        ingredients: "Oenothera Biennis Oil, Lavandula Angustifolia Oil, Squalane.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "rosehip-seed-oil",
+        name: "Pure Rosehip Seed Oil",
+        tagline: "Organic scar & texture repair",
+        description: "100% cold-pressed organic oil",
+        price: 42,
+        originalPrice: null,
+        image: "/images/products/serum-bottles-1.png",
+        badge: null,
+        category: "oil",
+        sizes: ["30ml"],
+        details: "Rich in vitamins A and C to promote skin regeneration and improve texture.",
+        howToUse: "Mix with moisturizer or apply directly to clean skin.",
+        ingredients: "100% Organic Rosa Canina (Rosehip) Seed Oil.",
+        delivery: "Free standard shipping on orders over $50."
+    },
+    {
+        id: "squalane-balancing-oil",
+        name: "Squalane Balancing Oil",
+        tagline: "Weightless moisture lock",
+        description: "Plant-derived pure squalane",
+        price: 36,
+        originalPrice: null,
+        image: "/images/products/amber-dropper-bottles.png",
+        badge: null,
+        category: "oil",
+        sizes: ["50ml"],
+        details: "A lightweight, non-comedogenic oil that perfectly mimics the skin's natural oils.",
+        howToUse: "Apply 2-3 drops as the final step in your routine.",
+        ingredients: "100% Plant-Derived Squalane.",
+        delivery: "Free standard shipping on orders over $50."
+    }
+]
